@@ -1,19 +1,19 @@
 # Description
 
 ## Input features
-| Field name  | Type | Example | Description | Importance |
+| Field name  | Type | Example | Description | Used for | Importance |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'SingleFamilyResidence', 'Apartment', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm' |Necessary
-| occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership', 'Lease' | Necessary
-| living_area | int | 75 | Living area of home in square meters | Necessary
-| lot_size_area | int | 1000 | Lot area in square meters | Low
-| secondary_area | int | 40 | Secondary area of home in square meters | Medium
-| rooms_total | int | 4 | Number of rooms in home | Low
-| association_fee | int | 3500 | Monthly co-operation member fee | Medium
-| year_built | int | 1950 | Building construction year | High
-| latitude | decimal | 59.405589 | Latitude of current residence | Necessary
-| longitude | decimal | 18.323536 | Longitude of current residence | Necessary
-| purchase_contract_date | string | '2024-01-14' | Usually left empty. Specifies the date on which the valuation occurs. Note that the transactions that the valuations are based on are timestamped on the purchase contract date. | Optional
+| property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm' | All | Necessary
+| occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership', 'Lease' | ATT| Necessary
+| living_area | int | 75 | Living area of home in square meters | All |Necessary
+| lot_size_area | int | 1000 | Lot area in square meters | STDTCF |Low
+| secondary_area | int | 40 | Secondary area of home in square meters | STDTCF |Medium
+| rooms_total | int | 4 | Number of rooms in home | A |Low
+| association_fee | int | 3500 | Monthly co-operation member fee | occupant_type = TenantOwnership |Medium
+| year_built | int | 1950 | Building construction year | All |High
+| latitude | decimal | 59.405589 | Latitude of current residence | All |Necessary
+| longitude | decimal | 18.323536 | Longitude of current residence | All |Necessary
+| purchase_contract_date | string | '2024-01-14' | Usually left empty. Specifies the date on which the valuation occurs. Note that the transactions that the valuations are based on are timestamped on the purchase contract date. | All |Optional
 
 
 ### Note on Importance
