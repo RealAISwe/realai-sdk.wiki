@@ -13,7 +13,7 @@
 | year_built | int | 1950 | Building construction year | All |High
 | latitude | decimal | 59.405589 | Latitude of current residence | All |Necessary
 | longitude | decimal | 18.323536 | Longitude of current residence | All |Necessary
-| purchase_contract_date (will be changed to 'valuation_date') | string | '2024-01-14' | Usually left empty. Specifies the date on which the valuation occurs. Note that the transactions that the valuations are based on are timestamped on the purchase contract date. | All |Optional
+| valuation_date | string | '2024-01-14' | Usually left empty. Specifies the date on which the valuation occurs. Note that the transactions that the valuations are based on are timestamped on the purchase contract date. | All |Optional
 
 
 ### Note on Importance
@@ -49,7 +49,7 @@ result = mm_client.models(input_features={
 					  "lot_size_area": 32,
 					  "secondary_area": None,
 					  "rooms_total": 3,
-					  "purchase_contract_date": "2022-04-01",
+					  "valuation_date": "2022-04-01",
 					  "latitude": 59.405589084302875,
 					  "longitude": 18.32353631202982,
 					  "occupant_type": "Owner",
@@ -74,7 +74,7 @@ curl --location --request POST  'https://api.modelmarket.io/v1/models/normal/rea
       "lot_size_area":32,
       "secondary_area":null,
       "rooms_total":3,
-      "purchase_contract_date":"2022-04-01",
+      "valuation_date":"2022-04-01",
       "latitude":59.405589084302875,
       "longitude":18.32353631202982,
       "occupant_type":"Owner",
