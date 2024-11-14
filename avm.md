@@ -9,7 +9,7 @@
 | lot_size_area | int | 1000 | Lot area in square meters | Low
 | secondary_area | int | 40 | Secondary area of home in square meters | Medium
 | rooms_total | int | 4 | Number of rooms in home | Low
-| association_fee | int | 3500 | Monthly co-operation member fee | Low
+| association_fee | int | 3500 | Monthly co-operation member fee | Medium
 | year_built | int | 1950 | Building construction year | High
 | latitude | decimal | 59.405589 | Latitude of current residence | Necessary
 | longitude | decimal | 18.323536 | Longitude of current residence | Necessary
@@ -17,7 +17,11 @@
 
 
 ### Importance
-A general measurement of the importance of the variable for the valuation model. Note that something with "low" importance still can be very important in some cases. Our recommendation is to include all information. 
+A general measurement of the importance of the variable for the valuation model. Note that something with "low" importance can still be very important in some cases. Our recommendation is to include all information. 
+
+### Property_sub_type
+We follow the RESO standard to the largest possible extent. However, the Swedish house types "kedjehus" ('chain house') and "radhus" ('row house') are not separated in the RESO standard. We use 'Terraced' for "kedjehus" and 'Townhouse' for "radhus". The difference is that for a "kedjehus" there is a building, usually a garage, between the houses that is connecting them.
+
 
 # Model Usage
 
