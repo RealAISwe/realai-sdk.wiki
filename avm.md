@@ -2,7 +2,7 @@
 
 ## Input features
 | Field name  | Type | Example | Description | Used for | Importance |
-| ------------- | ------------- | ------------- | ------------- |------------- |
+| ------------- | ------------- | ------------- | ------------- |------------- |------------- |
 | property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm' | All | Necessary
 | occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership', 'Lease' | ATT| Necessary
 | living_area | int | 75 | Living area of home in square meters | All |Necessary
