@@ -27,7 +27,7 @@ For apartments, you can assume that the occupant_type is 'TenantOwnership'. The 
 
 For 'SingleFamilyResidence' and 'Duplex', you can assume that occupant_type is "Owner". However, there are some rare cases where these types of houses are tenant ownerships. 
 
-At the moment, we treat houses on land leaseholds as "Owner". This might be changed in the future. In general, the model will overestimate the valuations on land leasehol. Due to generally low leases in Sweden, the error will not be as big as it otherwise would have been.
+At the moment, we treat houses on land leaseholds as "Owner". In general, the model will overestimate the valuations of land leaseholds. This error will likely be small due to low lease amounts in Sweden.
 
 
 # Model Usage
