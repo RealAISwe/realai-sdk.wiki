@@ -22,8 +22,12 @@ A general measurement of the importance of the variable for the valuation model.
 ### Note on property_sub_type
 We follow the RESO standard to the largest possible extent. However, the Swedish house types "kedjehus" ('chain house') and "radhus" ('row house') are not separated in the RESO standard. We use 'Terraced' for "kedjehus" and 'Townhouse' for "radhus". The difference is that for a "kedjehus" there is a building, usually a garage, between the houses that is connecting them.
 
-### Note on occupant_type
+### Notes on occupant_type
 For apartments, you can assume that the occupant_type is 'TenantOwnership'. The model does not perform valuations on apartments with ownership and it does not handle rental apartments. If you would try to do a valuation on a rental apartment, it would be treated as tenant ownership.
+
+For 'SingleFamilyResidence' and 'Duplex', you can assume that occupant_type is "Owner". However, there are some rare cases where these types of houses are tenant ownerships. 
+
+At the moment, we treat houses on land leaseholds as "Owner". This might be changed in the future. In general, the model will overestimate the valuations on land leasehol. Due to generally low leases in Sweden, the error will not be as big as it otherwise would have been.
 
 
 # Model Usage
