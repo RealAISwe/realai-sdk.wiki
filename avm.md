@@ -15,8 +15,6 @@
 | longitude | decimal | 18.323536 | Longitude of current residence | Necessary
 | purchase_contract_date | string | '2024-01-14' | Usually left empty. Specifies the date on which the valuation occurs. Note that the transactions that the valuations are based on are timestamped on the purchase contract date. | Optional
 
-### purchase_contract_date
-The `purchase_contract_date` is designated as the date on which the valuation occurs. By default, if this date is not specified, it will automatically be set to the current day.
 
 ### Importance
 A general measurement of the importance of the variable for the valuation model. Note that something with "low" importance still can be very important in some cases. Our recommendation is to include all information. 
