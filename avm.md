@@ -18,6 +18,9 @@
 ### purchase_contract_date
 The `purchase_contract_date` is designated as the date on which the valuation occurs. By default, if this date is not specified, it will automatically be set to the current day.
 
+### Importance
+A general measurement of the importance of the variable for the valuation model. Note that something with "low" importance still can be very important in some cases. Our recommendation is to include all information. 
+
 # Model Usage
 
 ## SDK
