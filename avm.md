@@ -1,19 +1,19 @@
 # Description
 
 ## Input features
-| Field name  | Type | Example | Description |
-| ------------- | ------------- | ------------- | ------------- |
-| property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'SingleFamilyResidence', 'Apartment', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm'
-| occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership', 'Lease'
-| living_area | int | 75 | Living area of home in square meters
-| lot_size_area | int | 1000 | Lot area in square meters
-| secondary_area | int | 40 | Secondary area of home in square meters
-| rooms_total | int | 4 | Number of rooms in home
-| association_fee | int | 3500 | Monthly co-operation member fee
-| year_built | int | 1950 | Building construction year
-| latitude | decimal | 59.405589 | Latitude of current residence
-| longitude | decimal | 18.323536 | Longitude of current residence
-| purchase_contract_date | string | '2024-01-14' | Purchase contract date
+| Field name  | Type | Example | Description | Importance |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'SingleFamilyResidence', 'Apartment', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm' |Necessary
+| occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership', 'Lease' | Necessary
+| living_area | int | 75 | Living area of home in square meters | Necessary
+| lot_size_area | int | 1000 | Lot area in square meters | Low
+| secondary_area | int | 40 | Secondary area of home in square meters | Medium
+| rooms_total | int | 4 | Number of rooms in home | Low
+| association_fee | int | 3500 | Monthly co-operation member fee | Low
+| year_built | int | 1950 | Building construction year | High
+| latitude | decimal | 59.405589 | Latitude of current residence | Necessary
+| longitude | decimal | 18.323536 | Longitude of current residence | Necessary
+| purchase_contract_date | string | '2024-01-14' | Usually left empty. Specifies the date on which the valuation occurs. Note that the transactions that the valuations are based on are timestamped on the purchase contract date. | Optional
 
 ### purchase_contract_date
 The `purchase_contract_date` is designated as the date on which the valuation occurs. By default, if this date is not specified, it will automatically be set to the current day.
