@@ -4,7 +4,7 @@
 | Field name  | Type | Example | Description | Used for | Importance |
 | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
 | property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm' | All | Necessary
-| occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership' | ATT| Necessary
+| occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership' | All | Necessary
 | living_area | int | 75 | Living area of home in square meters | All |Necessary
 | lot_size_area | int | 1000 | Lot area in square meters |  All houses |Low
 | secondary_area | int | 40 | Secondary area of home in square meters | All houses |Medium
