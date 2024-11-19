@@ -3,6 +3,7 @@
 ## Input features
 | Field name  | Type | Example | Description | Used for | Importance |
 | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
+| universal_property_id | Type | Example | Description | Used for | Importance |
 | property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm' | All | Necessary
 | occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership' | All | Necessary
 | living_area | int | 75 | Living area of home in square meters | All |Necessary
@@ -10,7 +11,7 @@
 | year_built | int | 1950 | Building construction year | All |High
 | latitude | decimal | 59.405589 | Latitude of current residence | All |Necessary
 | longitude | decimal | 18.323536 | Longitude of current residence | All |Necessary
-valuations are based on are timestamped on the purchase contract date. | All |Optional
+
 
 
 
