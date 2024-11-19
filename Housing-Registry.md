@@ -3,26 +3,26 @@
 ## Input features
 | Field name | Type | Example | Description | Used for | Importance |
 | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
-| universal_property_id | Type | Example | Description | Used for | Importance |
-| unparsed_address | Type | Example | Description | Used for | Importance |
-| street_name | Type | Example | Description | Used for | Importance |
-| street_number | Type | Example | Description | Used for | Importance |
-| street_suffix | Type | Example | Description | Used for | Importance |
-| is_meter_address...  | Type | Example | Description | Used for | Importance |
-| postal_code | Type | Example | Description | Used for | Importance |
-| postal_city| Type | Example | Description | Used for | Importance |
-| apartment_number... | Type | Example | Description | Used for | Importance |
+| universal_property_id | Type | Example | Description | All | Importance |
+| unparsed_address | Type | Example | Description | All | Importance |
+| street_name | Type | Example | Description | All | Importance |
+| street_number | Type | Example | Description | All | Importance |
+| street_suffix | Type | Example | Description | All | Importance |
+| is_meter_address...  | Type | Example | Description | All | Importance |
+| postal_code | Type | Example | Description | All | Importance |
+| postal_city| Type | Example | Description | All | Importance |
+| apartment_number... | Type | Example | Description | Apartment | Importance |
 | property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm' | All | Necessary
 | occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership' | All | Necessary
-| house_number... | Type | Example | Description | Used for | Importance |
+| house_number... | Type | Example | Description | All | Importance |
 
 | living_area | int | 75 | Living area of home in square meters | All |Necessary
-| rooms_total | int | 4 | Number of rooms in home | Apartment |Low
+| rooms_total | int | 4 | Number of rooms in home | Apartment... |Low
 | year_built | int | 1950 | Building construction year | All |High
 | latitude | decimal | 59.405589 | Latitude of current residence | All |Necessary
 | longitude | decimal | 18.323536 | Longitude of current residence | All |Necessary
-| floor... | Type | Example | Description | Used for | Importance |
-| floors... | Type | Example | Description | Used for | Importance |
+| floor... | Type | Example | Description | Apartment | Importance |
+| floors... | Type | Example | Description | Apartment | Importance |
 
 
 
