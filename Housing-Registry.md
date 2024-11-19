@@ -3,15 +3,15 @@
 ## Input features
 | Field name | Type | Example | Description | Used for |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| universal_property_id | Type | Example | Description | All |
-| unparsed_address | Type | Example | Description | All |
-| street_name | Type | Example | Description | All |
-| street_number | Type | Example | Description | All |
-| street_suffix | Type | Example | Description | All |
-| is_meter_address...  | Type | Example | Description | All |
-| postal_code | Type | Example | Description | All |
-| postal_city| Type | Example | Description | All |
-| apartment_number... | Type | Example | Description | Apartment |
+| universal_property_id | Type | Example | unique id (serial number) for all residences| All |
+| unparsed_address | Type | Example | address of the residence (street, nr, letter, postal code, postal area)| All |
+| street_name | Type | Example | street name in address| All |
+| street_number | Type | Example | street number in address | All |
+| street_suffix | Type | Example | suffix in address | All |
+| is_meter_address...  | Type | Example | 1 = the address is a meter address (i.e. the number of the address is of type "302-12") 0 = the address is not a meter address | All |
+| postal_code | Type | Example | postal code| All |
+| postal_city| Type | Example | postal area | All |
+| apartment_number... | Type | Example | unique number on every apartment at the same address| Apartment |
 | property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm' | All | Necessary
 | occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership' | All | 
 | house_number... | Type | Example | Description | All |
@@ -20,8 +20,8 @@
 | year_built | int | 1950 | Building construction year | All |
 | latitude | decimal | 59.405589 | Latitude of current residence | All |
 | longitude | decimal | 18.323536 | Longitude of current residence | All |
-| floor... | Type | Example | Description | Apartment |
-| floors... | Type | Example | Description | Apartment |
+| floor... | Type | Example | the floor if the residence | Apartment |
+| floors... | Type | Example | the highest floor on the address| Apartment |
 
 
 
