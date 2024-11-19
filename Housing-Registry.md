@@ -3,25 +3,25 @@
 ## Input features
 | Field name | Type | Example | Description | Used for |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| universal_property_id | Type | Example | unique id (serial number) for all residences| All |
-| unparsed_address | Type | Example | address of the residence (street, nr, letter, postal code, postal area)| All |
-| street_name | Type | Example | street name in address| All |
-| street_number | Type | Example | street number in address | All |
-| street_suffix | Type | Example | suffix in address | All |
-| is_meter_address...  | Type | Example | 1 = the address is a meter address (i.e. the number of the address is of type "302-12") 0 = the address is not a meter address | All |
-| postal_code | Type | Example | postal code| All |
-| postal_city| Type | Example | postal area | All |
-| apartment_number... | Type | Example | unique number on every apartment at the same address| Apartment |
+| universal_property_id | varchar(255) | Example | unique id (serial number) for all residences| All |
+| unparsed_address | varchar(60) | Storgatan 1A, 123 22... DISKUTERA | address of the residence (street, nr, letter, postal code, postal area)| All |
+| street_name | varchar(60) | Storgatan | street name in address| All |
+| street_number | list | [1,3,None]| street number in address | All |
+| street_suffix | char(5) | A| suffix in address | All |
+| is_meter_address...  | tinyint(1) | 1 | 1 = the address is a meter address (i.e. the number of the address is of type "302-12") 0 = the address is not a meter address | All |
+| postal_code | varchar(7) | Example | postal code| All |
+| postal_city| varchar(40) | Example | postal area | All |
+| apartment_number... | smallint(4) | Example | unique number on every apartment at the same address| Apartment |
 | property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm', 'Other...', 'Unknown...' | All | 
 | occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership' | All | 
-| house_number... | Type | Example | Description | All |
+| house_number... | mediumint(5) | Example | Description | All |
 | living_area | int | 75 | Living area of home in square meters | All | 
 | rooms_total | int | 4 | Number of rooms in home | Apartment... |
 | year_built | int | 1950 | Building construction year | All |
 | latitude | decimal | 59.405589 | Latitude of current residence | All |
 | longitude | decimal | 18.323536 | Longitude of current residence | All |
-| floor... | Type | Example | the floor if the residence | Apartment |
-| floors... | Type | Example | the highest floor on the address| Apartment |
+| floor... | Type | 2 | the floor if the residence | Apartment |
+| floors... | Type | 4 | the highest floor on the address| Apartment |
 
 
 
