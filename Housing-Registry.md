@@ -1,9 +1,16 @@
 # Description
 
 ## Input features
-| Field name  | Type | Example | Description | Used for | Importance |
+| Field name | Type | Example | Description | Used for | Importance |
 | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
 | universal_property_id | Type | Example | Description | Used for | Importance |
+| unparsed_address | Type | Example | Description | Used for | Importance |
+| street_name | Type | Example | Description | Used for | Importance |
+| street_number | Type | Example | Description | Used for | Importance |
+| street_suffix | Type | Example | Description | Used for | Importance |
+| is_meter_address...  | Type | Example | Description | Used for | Importance |
+| postal_code | Type | Example | Description | Used for | Importance |
+| postal_city| Type | Example | Description | Used for | Importance |
 | property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm' | All | Necessary
 | occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership' | All | Necessary
 | living_area | int | 75 | Living area of home in square meters | All |Necessary
