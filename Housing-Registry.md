@@ -12,7 +12,7 @@
 | postal_code | Type | Example | postal code| All |
 | postal_city| Type | Example | postal area | All |
 | apartment_number... | Type | Example | unique number on every apartment at the same address| Apartment |
-| property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm' | All | Necessary
+| property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm', 'Other...', 'Unknown...' | All | 
 | occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership' | All | 
 | house_number... | Type | Example | Description | All |
 | living_area | int | 75 | Living area of home in square meters | All | 
