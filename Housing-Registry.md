@@ -1,6 +1,11 @@
 # Description
 
-## Input features
+## Search parameters
+| Field name | Type | Example | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| unparsed_address | varchar(60) | Storgatan 1A, 12322... DISKUTERA | address of the residence (street, nr, letter, postal code, postal area)|
+
+## Result
 | Field name | Type | Example | Description | Used for |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | universal_property_id | varchar(255) | Example | unique id (serial number) for all residences| All |
