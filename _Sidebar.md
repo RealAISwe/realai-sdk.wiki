@@ -5,10 +5,11 @@
    - **[General Model Description*](general-model-description)**
    - **Regression models**
      - [AVM](avm)  
-   - **Computer vision**
+   - **Computer vision classifier**
      - [Image Type classifier*](image-type-classifier)
-       - [Room Type classifier*](room-type-classifier)
-         - [Floor plan parser*](floor-plan-parser)
+     - [Room Type classifier*](room-type-classifier)
+     - [Floor plan parser*](floor-plan-parser)
+   - **Computer vision extraction**
      - [Housing Cooperative Annual Report Parser*](housing-cooperative-annual-report-parser)
      - [Housing Cooperative Bylaws Parser*](housing-cooperative-bylaws-parser)
      - [Energy Declaration parser*](energy-declaration-parser)
