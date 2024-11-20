@@ -20,8 +20,8 @@
 | property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm', 'Other...', 'Unknown...' | All | 
 | occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership' | All | 
 | house_number... | mediumint(5) | 1 | Description | All |
-| living_area | int | 75 | Living area of home in square meters | All | 
-| rooms_total | int | 4 | Number of rooms in home | Apartment... |
+| living_area | decimal | 75 | Living area of home in square meters | All | 
+| rooms_total | decimal | 4 | Number of rooms in home | Apartment... |
 | year_built | int | 1950 | Building construction year | All |
 | latitude | decimal | 59.405589 | Latitude of current residence | All |
 | longitude | decimal | 18.323536 | Longitude of current residence | All |
