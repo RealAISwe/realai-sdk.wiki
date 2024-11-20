@@ -2,7 +2,17 @@
   - [Access Token](access-token)
 
 - **Models**
-   - [AVM](avm)  
+   - **[General Model Description*](general-model-description)**
+   - **Regression models**
+     - [AVM](avm)  
+   - **Computer vision**
+     - [Floor plan parser*](floor-plan-parser)
+     - [Housing Cooperative Annual Report Parser*](housing-cooperative-annual-report-parser)
+     - [Housing Cooperative Bylaws Parser*](housing-cooperative-bylaws-parser)
+     - [Energy Declaration parser*](energy-declaration-parser)
+   - **Generative models**
+     - [Ad Description Generator*](ad-description-generator) 
+     - [Virtual assistant*](virtual-assistant)
 
 - **Data**
    - [Housing Registry](Housing-Registry)
