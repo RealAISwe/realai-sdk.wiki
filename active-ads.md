@@ -6,7 +6,7 @@ This endpoint allows users to search for active property ads across multiple bro
 |----------------------|-----------------------|
 | **street_name**      | Drottninggatan        |
 | **street_number**    | 12B                  |
-| **apartment_number** | 3A                   |
+| **apartment_number** | 1001                   |
 | **postcode**         | 111 51               |
 | **city**             | Stockholm            |
 | **municipality**     | Stockholm Kommun     |
@@ -24,7 +24,7 @@ This endpoint allows users to search for active property ads across multiple bro
       "address": {
         "street_name": "Drottninggatan",
         "street_number": "12B",
-        "apartment_number": "3A",
+        "apartment_number": "1001",
         "postcode": "111 51",
         "city": "Stockholm",
         "municipality": "Stockholm Kommun",
