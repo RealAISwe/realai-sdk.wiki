@@ -15,7 +15,7 @@
      - [Energy Declaration parser*](energy-declaration-parser)
    - **Generative models**
      - [Ad Description Generator*](ad-description-generator) 
-     - [Virtual assistant*](virtual-assistant)
+     - [Virtual Assistant*](virtual-assistant)
 
 - **Data**
    - [Housing Registry](Housing-Registry)
