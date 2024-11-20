@@ -4,4 +4,4 @@
 
 - **Models**
    - [AVM](avm)  
-   - [HousingRegistry](housingreg)
+   - [HousingRegistry](Housing-Registry)
