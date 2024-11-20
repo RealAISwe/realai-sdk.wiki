@@ -1,5 +1,7 @@
 # Description
 
+THIS DOCUMENTATION IS UNDER DEVELOPMENT! EVERYTHING WITH A ... AFTER IT MIGHT CHANGE. OTHER STUFF MIGHT CHANGE TOO :)
+
 ## Search parameters
 | Field name | Type | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
