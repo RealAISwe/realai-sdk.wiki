@@ -21,8 +21,6 @@ This endpoint allows users to search for active property ads across multiple bro
 {
   "ads": [
     {
-      "title": "Modern Apartment in Stockholm",
-      "description": "A 2-bedroom apartment located in central Stockholm.",
       "address": {
         "street_name": "Drottninggatan",
         "street_number": "12B",
@@ -35,8 +33,6 @@ This endpoint allows users to search for active property ads across multiple bro
       "url": "https://examplebroker.com/ad/12345"
     },
     {
-      "title": "Cozy House in Gothenburg",
-      "description": "A charming 3-bedroom house in a quiet neighborhood.",
       "address": {
         "street_name": "Kungsgatan",
         "street_number": "45A",
