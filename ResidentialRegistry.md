@@ -5,13 +5,13 @@ THIS DOCUMENTATION IS UNDER DEVELOPMENT! EVERYTHING WITH A ... AFTER IT MIGHT CH
 ## Search parameters
 | Field name | Type | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| unparsed_address | varchar(60) | Storgatan 1A, 123 22 Stockholm... DISKUTERA | address of the residence (street, nr, letter, postal code, postal area)|
+| unparsed_address | varchar(60) | Storgatan 1A, 123 22, Stockholm | address of the residence (street nr letter, postal code, postal area)|
 
 ## Result
 | Field name | Type | Example | Description | Used for |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | universal_property_id | varchar(255) | Example | unique id (serial number) for all residences| All |
-| unparsed_address | varchar(60) | Storgatan 1A, 12322... DISKUTERA | address of the residence (street, nr, letter, postal code, postal area)| All |
+| unparsed_address | varchar(60) | Storgatan 1A, 12322, Stockholm | address of the residence (street, nr, letter, postal code, postal area)| All |
 | street_name | varchar(60) | Storgatan | street name in address| All |
 | street_number | list | [1,3,None]| street number in address | All |
 | street_suffix | char(5) | A| suffix in address | All |
