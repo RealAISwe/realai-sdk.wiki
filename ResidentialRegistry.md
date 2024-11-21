@@ -5,7 +5,7 @@ THIS DOCUMENTATION IS UNDER DEVELOPMENT! EVERYTHING WITH A ... AFTER IT MIGHT CH
 ## Search parameters
 | Field name | Type | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| unparsed_address | varchar(60) | Storgatan 1A, 12322... DISKUTERA | address of the residence (street, nr, letter, postal code, postal area)|
+| unparsed_address | varchar(60) | Storgatan 1A, 123 22 Stockholm... DISKUTERA | address of the residence (street, nr, letter, postal code, postal area)|
 
 ## Result
 | Field name | Type | Example | Description | Used for |
@@ -30,7 +30,8 @@ THIS DOCUMENTATION IS UNDER DEVELOPMENT! EVERYTHING WITH A ... AFTER IT MIGHT CH
 | floor... | Type | 2 | the floor if the residence | Apartment |
 | floors... | Type | 4 | the highest floor on the address| Apartment |
 
-
+### Note on address
+Every street_name is unique within each postal_area. If there is a postal_area in the API call, postal_code is not used. The postal codes in Sweden change frequently, which leads to errors. 
 
 ### Note on property_sub_type
 We follow the RESO standard to the largest possible extent. However, the Swedish house types "kedjehus" ('chain house') and "radhus" ('row house') are not separated in the RESO standard. We use 'Terraced' for "kedjehus" and 'Townhouse' for "radhus". The difference is that for a "kedjehus" there is a building, usually a garage, between the houses that is connecting them.
