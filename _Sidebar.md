@@ -3,7 +3,7 @@
 
 - **Models**
    - **[General Model Description*](general-model-description)**
-   - **Regression models**
+   - **Prediction models**
      - [AVM](avm)  
    - **Computer vision classifier**
      - [Image Type classifier*](image-type-classifier)
