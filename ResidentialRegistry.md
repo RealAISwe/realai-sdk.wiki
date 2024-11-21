@@ -5,7 +5,15 @@ THIS DOCUMENTATION IS UNDER DEVELOPMENT! EVERYTHING WITH A ... AFTER IT MIGHT CH
 ## Search parameters
 | Field name | Type | Example | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| unparsed_address | varchar(60) | Storgatan 1A, 123 22, Stockholm | address of the residence (street nr letter, postal code, postal area)|
+| street_name | varchar(60) | Storgatan | street name in address| All |
+| street_number | list | [1,3,None]| street number in address | All |
+| street_suffix | char(5) | A| suffix in address | All |
+| is_meter_address...  | tinyint(1) | 1 | 1 = the address is a meter address (i.e. the number of the address is of type "302-12") 0 = the address is not a meter address | All |
+| postal_code | varchar(7) | 12322 | postal code| All |
+| postal_city| varchar(40) | Stockholm | postal area | All |
+
+unparsed_address? Needed from the beginning or maybe add later?
+
 
 ## Result
 | Field name | Type | Example | Description | Used for |
