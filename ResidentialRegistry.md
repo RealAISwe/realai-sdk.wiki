@@ -36,8 +36,8 @@ unparsed_address? Needed from the beginning or maybe add later?
 | year_built | int | 1950 | Building construction year | All |
 | latitude | decimal | 59.405589 | Latitude of current residence | All |
 | longitude | decimal | 18.323536 | Longitude of current residence | All |
-| floor... | Type | 2 | the floor if the residence | Apartment |
-| floors... | Type | 4 | the highest floor on the address| Apartment |
+| entry_level | int | 2 | the floor of the residence i.e. where the entry is | Apartment |
+| stories_total | int | 4 | the highest floor on the address| Apartment |
 
 ### Note on address
 Every street_name is unique within each postal_area. If there is a postal_area in the API call, postal_code is not used. The postal codes in Sweden change frequently, which leads to errors. 
