@@ -24,13 +24,13 @@ unparsed_address? Needed from the beginning or maybe add later?
 | street_name | varchar(60) | Storgatan | street name in address| All |
 | street_number | list | [1,3,None]| street number in address | All |
 | street_suffix | char(5) | A| suffix in address | All |
-| is_meter_address...  | tinyint(1) | 1 | 1 = the address is a meter address (i.e. the number of the address is of type "302-12") 0 = the address is not a meter address | All |
+| is_meter_address  | tinyint(1) | 1 | 1 = the address is a meter address (i.e. the number of the address is of type "302-12") 0 = the address is not a meter address | All |
 | postal_code | varchar(7) | 12322 | postal code| All |
 | postal_city| varchar(40) | Stockholm | postal area | All |
 | unit_number | smallint(4) | Example | unique number on every apartment at the same address| Apartment |
 | property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm', 'Other...', 'Unknown...' | All | 
 | occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership' | All | 
-| house_number... | mediumint(5) | 1 | Description | All |
+| building_number | mediumint(5) | 1 | A numeric ID to identify buildings on the same property | All |
 | living_area | decimal | 75 | Living area of home in square meters | All | 
 | rooms_total | decimal | 4 | Number of rooms in home | Apartment... |
 | year_built | int | 1950 | Building construction year | All |
