@@ -19,7 +19,7 @@ unparsed_address? Needed from the beginning or maybe add later?
 ## Result
 | Field name | Type | Example | Description | Used for |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| universal_property_id | varchar(255) | Example | unique id (serial number) for all residences| All |
+| universal_property_id | varchar(255) | Example | unique id (uuid) for all residences| All |
 | unparsed_address | varchar(60) | Storgatan 1A, 12322, Stockholm, lgh 1001 | address of the residence (street, nr, letter, postal code, postal area, apartment number (if apartment) )| All |
 | street_name | varchar(60) | Storgatan | street name in address| All |
 | street_number | list | [1,3,None]| street number in address | All |
