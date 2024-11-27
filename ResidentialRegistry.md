@@ -8,7 +8,7 @@ THIS DOCUMENTATION IS UNDER DEVELOPMENT! EVERYTHING WITH A ... AFTER IT MIGHT CH
 | street_name | varchar(60) | Storgatan | street name in address| All |
 | street_number | list | [1,3,None]| street number in address | All |
 | street_suffix | char(5) | A| suffix in address | All |
-| is_meter_address...  | tinyint(1) | 1 | 1 = the address is a meter address (i.e. the number of the address is of type "302-12") 0 = the address is not a meter address | All |
+| is_meter_address  | tinyint(1) | 1 | 1 = the address is a meter address (i.e. the number of the address is of type "302-12") 0 = the address is not a meter address | All |
 | postal_code | varchar(7) | 12322 | postal code| All |
 | postal_city| varchar(40) | Stockholm | postal area | All |
 | unit_number | smallint(4) | Example | unique number on every apartment at the same address| Apartment |
