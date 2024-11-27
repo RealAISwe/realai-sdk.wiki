@@ -27,7 +27,7 @@ unparsed_address? Needed from the beginning or maybe add later?
 | is_meter_address  | tinyint(1) | 1 | 1 = the address is a meter address (i.e. the number of the address is of type "302-12") 0 = the address is not a meter address | All |
 | postal_code | varchar(7) | 12322 | postal code| All |
 | postal_city| varchar(40) | Stockholm | postal area | All |
-| unit_number | smallint(4) | Example | unique number on every apartment at the same address| Apartment |
+| unit_number | smallint(4) | 1001 | unique number on every apartment at the same address| Apartment |
 | property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm', 'Other...', 'Unknown...' | All | 
 | occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership' | All | 
 | building_number | mediumint(5) | 1 | A numeric ID to identify buildings on the same property | All |
