@@ -18,7 +18,7 @@
      - [Virtual Assistant*](virtual-assistant)
 
 - **Data**
-   - [Housing Registry](Housing-Registry)
+   - [Residential Registry](ResidentialRegistry)
    - [Active Ads](active-ads)
 
 - **Widget**
