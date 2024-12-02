@@ -35,15 +35,15 @@ At the moment, we treat houses on land leaseholds as "Owner". In general, the mo
 ## SDK
 
 ```python
-import modelmarket as mm
+import realai 
 import pandas as pd
 
-mm_client = mm.Client()
+realai_client = realai.Client()
 # Login
-mm_client.authenticate("USER","PASSWORD")
+realai_client.authenticate("USER","PASSWORD")
 
 # Perform inference and get the predicted value
-result = mm_client.models(input_features={
+result = realai_client.avm(input_features={
 					  "property_sub_type": "SingleFamilyResidence",
 					  "living_area": 150,
 					  "lot_size_area": 32,
@@ -55,9 +55,7 @@ result = mm_client.models(input_features={
 					  "occupant_type": "Owner",
 					  "association_fee": None,
 					  "year_built": 1992
-				   }, 
-				   provider="realai",
-				   model_name="avm")
+				   })
 
 
 # Print the predicted probability of moving
