@@ -8,7 +8,7 @@ THIS DOCUMENTATION IS UNDER DEVELOPMENT, BUT WE THINK MOST THINGS ARE CORRECT NO
 | street_name | varchar(60) | Storgatan | street name in address| All |
 | street_number | list | [1,3,None]| street number in address | All |
 | street_suffix | char(5) | A| suffix in address | All |
-| street_additional_info  | varchar(40) | StreetAddress | Street Address (= most common), Metric Address, Village Address, Farm Address. If missing, presume it is a Street Address| All |
+| street_additional_info  | varchar(40) | StreetAddress | Street Address (= most common), Metric Address, Village Address, Farm Address. Note: This information is not necessary | All |
 | postal_code | varchar(7) | 12322 | postal code| All |
 | postal_city| varchar(40) | Stockholm | postal area | All |
 | unit_number | smallint(4) | 1001 | unique number on every apartment at the same address| Apartment |
@@ -40,7 +40,7 @@ unparsed_address? Needed from the beginning or maybe add later?
 | stories_total | int | 4 | the highest floor on the address| Apartment |
 
 ### Note on address
-Every street_name is unique within each postal_area. If there is a postal_area in the API call, postal_code is not used. The postal codes in Sweden change frequently, which leads to errors. 
+Every street_name is unique within each postal_area. If there is a postal_area in the API call, postal_code is not used. The postal codes in Sweden change frequently, which leads to errors. Postal areas are more stable over time. 
 
 ### Note on property_sub_type
 We follow the RESO standard to the largest possible extent. However, the Swedish house types "kedjehus" ('chain house') and "radhus" ('row house') are not separated in the RESO standard. We use 'Terraced' for "kedjehus" and 'Townhouse' for "radhus". The difference is that for a "kedjehus" there is a building, usually a garage, between the houses that is connecting them.
