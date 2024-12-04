@@ -66,3 +66,10 @@ mm_client.authenticate("USER","PASSWORD")
 
 # Perform inference and get the predicted value
 ```
+
+### Residential Registry cURL Request
+```
+curl --location 'https://api.modelmarket.io/v1/data/realai/residential-registry?street_name=Storgatan&street_number=1%2C28&street_suffix=A&street_additional_info=standard&postal_code=75331&postal_city=Uppsala&unit_number=1001&limit=1' \
+--header 'Accept: application/json' \
+--header 'Authorization: Bearer <ACCESS_TOKEN>'
+```
