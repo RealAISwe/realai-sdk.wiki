@@ -24,4 +24,4 @@
 - **Widget**
    - [AVM Widget](AVM-Widget)
 - **Other**
-   -[Privacy Policy](privacy-policy)
+   - [Privacy Policy](privacy-policy)
