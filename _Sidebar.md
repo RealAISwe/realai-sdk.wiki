@@ -25,7 +25,7 @@
    - [AVM Widget](AVM-Widget)
 
 - **Legal**
+   - [Terms of Use](terms-of-use)
    - [Privacy Policy](privacy-policy)
    - [Subprocessors](subprocessors)
    - [Licenses for Dependencies](licenses-for-dependencies)
-   - [Terms of Use](terms-of-use)
