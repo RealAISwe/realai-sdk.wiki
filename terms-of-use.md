@@ -33,7 +33,7 @@ When using the API, you agree that you will not:
 
 ### 4. **Data Usage and Privacy**
 
-- The data you retrieve or send using the API must comply with our [Privacy Policy]().
+- The data you retrieve or send using the API must comply with our [Privacy Policy](https://github.com/RealAISwe/realai-sdk/wiki/privacy-policy).
 - You are responsible for ensuring that your use of the API complies with applicable data protection laws.
 - We may monitor API usage to ensure compliance with these Terms.
 
