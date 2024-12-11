@@ -2,7 +2,7 @@
 
 **1. Introduction**
 
-This Privacy Policy outlines how RealAI ("we," "our," or "us") collects, uses, and protects personal data in compliance with applicable data protection laws, including the General Data Protection Regulation (GDPR).
+This Privacy Policy outlines how Real AI Sweden AB ("we," "our," or "us") collects, uses, and protects personal data in compliance with applicable data protection laws, including the General Data Protection Regulation (GDPR).
 
 **2. Data Collection**
 
@@ -65,7 +65,7 @@ We may update this Privacy Policy periodically. Users will be notified of signif
 
 For questions or concerns about this Privacy Policy or data processing practices, contact us at:
 
-RealAI Sweden AB
+Real AI Sweden AB 
 
 privacy@realai.se
 
