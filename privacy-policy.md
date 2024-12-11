@@ -65,7 +65,8 @@ We may update this Privacy Policy periodically. Users will be notified of signif
 
 For questions or concerns about this Privacy Policy or data processing practices, contact us at:
 
-RealAI Swedeb AB
+RealAI Sweden AB
+
 privacy@realai.se
 
 By using our services, you acknowledge that you have read and understood this Privacy Policy.
