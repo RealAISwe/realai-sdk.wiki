@@ -8,7 +8,7 @@ THIS DOCUMENTATION IS UNDER DEVELOPMENT, BUT WE THINK MOST THINGS ARE CORRECT NO
 | street_name | varchar(60) | Storgatan | street name in address| All |
 | street_number | list | [1,3,None]| street number in address | All |
 | street_suffix | char(5) | A| suffix in address | All |
-| street_additional_info  | varchar(40) | StreetAddress | Street Address (= most common), Metric Address, Village Address, Farm Address. Note: This information is not necessary | All |
+| street_additional_info  | varchar(40) | StreetAddress | `street_address` (= most common), `metric_address`, `village_address`, `farm_address`. Note: This information is not necessary | All |
 | postal_code | varchar(7) | 12322 | postal code| All |
 | postal_city| varchar(40) | Stockholm | postal area | All |
 | unit_number | smallint(4) | 1001 | unique number on every apartment at the same address| Apartment |
@@ -24,7 +24,7 @@ unparsed_address? Needed from the beginning or maybe add later?
 | street_name | varchar(60) | Storgatan | street name in address| All |
 | street_number | list | [1,3,None]| street number in address | All |
 | street_suffix | char(5) | A| suffix in address | All |
-| street_additional_info  | varchar(40)) | StreetAddress | Street Address (= most common), Metric Address, Village Address, Farm Address. If missing, presume it is a Street Address| All |
+| street_additional_info  | varchar(40)) | StreetAddress | `street_address` (= most common), `metric_address`, `village_address`, `farm_address`. If missing, presume it is a `street_address` | All |
 | postal_code | varchar(7) | 12322 | postal code| All |
 | postal_city| varchar(40) | Stockholm | postal area | All |
 | unit_number | smallint(4) | 1001 | unique number on every apartment at the same address| Apartment |
