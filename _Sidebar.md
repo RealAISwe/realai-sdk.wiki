@@ -23,7 +23,8 @@
 
 - **Widget**
    - [AVM Widget](AVM-Widget)
-- **Other**
+
+- **Legal**
    - [Privacy Policy](privacy-policy)
    - [Subprocessors](subprocessors)
    - [Licenses for Dependencies](licenses-for-dependencies)
