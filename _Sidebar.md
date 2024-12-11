@@ -26,4 +26,4 @@
 - **Other**
    - [Privacy Policy](privacy-policy)
    - [Subprocessors](subprocessors)
-   - [Licenses](licenses)
+   - [Licenses for Dependencies](licenses-for-dependencies)
