@@ -1,5 +1,3 @@
-**1. List of Subprocessors**
-
 This document outlines the subprocessors (also referred to as sub-data processors) engaged by Real AI Sweden ("we," "our," or "us") to process personal data on behalf of our customers. Subprocessors are third-party service providers that have or may have access to personal data to perform specific services on our behalf.
 
 **Subprocessor List**
