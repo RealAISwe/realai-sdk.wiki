@@ -57,14 +57,14 @@ We follow the RESO standard to the largest possible extent. However, the Swedish
 ## SDK
 
 ```python
-import modelmarket as mm
+import realai
 import pandas as pd
 
-mm_client = mm.Client()
+realai_client = realai.Client()
 # Login
-mm_client.authenticate("USER","PASSWORD")
+realai_client.authenticate("USER","PASSWORD")
 
-# Perform inference and get the predicted value
+realai_client.residential_registry(params={"street_name":"Storgatan"})
 ```
 
 ### Residential Registry cURL Request
