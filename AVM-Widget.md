@@ -13,8 +13,8 @@ Additionally, the widget can be customized to match the broker's website design,
 # Code example
 ```<div style="display: flex; justify-content: center; align-items: center; width: 100%; height: 100%; min-height: 652px; min-width:804px">
     <iframe src="https://valuation-iframe.modelmarket.io/?main_color=%23003063ff" style="width: 1300px; height: 658px; transform: scale(0.9); transform-origin: 0 0; border: none; outline: none;" frameborder="0" allowfullscreen></iframe>
-</div>```
-
+</div>
+```
 
 # Preview
 
