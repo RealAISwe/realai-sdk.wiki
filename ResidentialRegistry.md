@@ -51,16 +51,16 @@ We follow the RESO standard to the largest possible extent. However, the Swedish
  - Single family houses that are labeled "unknown" are usually owned by a legal entity
  - For valuation purposes, a single family house with unknown occupant type can still be valued as if it was owned by a private individual
  - If a value is 'Unknown': Ask the user
- - Farms cannot get a valuation as a farm. The AVM can only perform a valuation for a normal house. In order to do a valuation, home_type needs to be recoded to 'SingleFamilyHouse'. If so, we recommend a note to the user that the valuation does not include the value of the land or the farm buildings
+ - Farms cannot get a valuation as a farm. The AVM can only perform a valuation for a normal house. To do a valuation, home_type needs to be recoded to 'SingleFamilyHouse'. If so, we recommend a note to the user that the valuation does not include the value of the land or the farm buildings
  
 
 ## How to handle different combinations of home_type and ownership_type in AVM
-The table below covers all possible combinations. The use case is when there is a user that is doing a valuation of a home and there is a possibility for the user to change information. Some general rules will handle many of the recommendations in the table:
+The table below covers all possible combinations and our recommendations on how to handle them. The use case we cover is when a user is doing a valuation of a home and there is a possibility for the user to change information. Some general rules will handle many of the recommendations in the table:
  - ownership_type = Tenancy : No valuations can be provided unless ownership_type is changed by the user
  - ownership_type = SiteLeashold : At the moment, our AVM does not handle site leashold. The valuation must be done as if the ownership_type is 'Owner'. We suggest automatically recoding. However, the valuation will be to high and it might be appropriate to add a comment to the user.
- - home_type = cabin : Be aware that the houses that are classified as cabins might be something else. Many cabins have been upgraded to normal houses. If for instance the user lives in the house, it is by definition no longer a cabin. In that case, we suggest that home_type is changed to 'Owner'
+ - home_type = cabin: Be aware that the houses that are classified as cabins might be something else. Many cabins have been upgraded to normal houses. If for instance, the user lives in the house, it is no longer a cabin. In that case, we suggest that home_type is changed to 'Owner'
 
-In the table below, cases that is not covered by the recommendation above are marked with an asterisk (*)
+In the table below, cases that are not covered by the recommendation above are marked with an asterisk (*)
 
 | home_type| ownership_type | frequency|  how to handle | 
 | ------------- | ------------- | ------------- | ------------- |
@@ -81,12 +81,12 @@ Townhouse|Unknown|1k-10k|Ask user for ownership_type|
 Townhouse|SiteLeashold|10k-100k|Recode 'SiteLeashold' to 'Owner'|
 Farm|Owner|100k-1M|Recode home_type to 'SingleFamilyResidence'|
 Farm|Tenancy|1k-10k|Tenancy = no valuation unless the user changes ownership_type|
-Farm|TenantOwnership|<100|Not sure about theese, need to investigate. Until then: Ask user for both home_type and ownership_type*|
+Farm|TenantOwnership|<100|Not sure about these, need to investigate. Until then: Ask the user for both home_type and ownership_type*|
 Farm|Unknown|0|No need to handle|
 Farm|SiteLeashold|<100|Recode home_type to SingleFamilyResidence and 'SiteLeashold' to 'Owner'|
 Cabin|Owner|10k-100k|If user live in the house: Recode home_type to "SingleFamilyResidence'|
 Cabin|Tenancy|100-1k|Tenancy = no valuation unless the user changes ownership_type|
-Cabin|TenantOwnership|<100|Not sure about theese, need to investigate. Until then: Ask user for both home_type and ownership_type*|
+Cabin|TenantOwnership|<100|Not sure about these, need to investigate. Until then: Ask user for both home_type and ownership_type*|
 Cabin|Unknown|0|No need to handle|
 Cabin|SiteLeashold|<100|Recode ownership_type to "Owner". If the user lives in the house, recode home_type to cabin|
 Apartment|Owner|100-1k|Apartment with ownership_type cannot get valuations at the moment|
