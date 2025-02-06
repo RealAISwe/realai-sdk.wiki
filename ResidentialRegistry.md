@@ -51,6 +51,45 @@ We follow the RESO standard to the largest possible extent. However, the Swedish
 - Single family houses that are labeled "unknown" are usually owned by a legal entity
 - For valuation purposes, a single family house with unknown occupant type can still be valued as if it was owned by a private individual
 
+## How to handle different combinations of home_type and ownership_type in AVM
+| home_type| ownership_type | frequency|  how to handle | 
+| ------------- | ------------- | ------------- | ------------- |
+SingleFamilyResidence|Owner|>1M|As it is|
+SingleFamilyResidence|Tenancy|10k-100k|Tenancy = no valuation unless the user changes ownership_type|
+SingleFamilyResidence|TenantOwnership|1k-10k|Recode SignleFamilyResidense to 'Terraced'|
+SingleFamilyResidence|Unknown|0|No need to handle|
+SingleFamilyResidence|SiteLeashold|10k-100k|Recode 'SiteLeashold' to 'Owner'|
+Terraced|Owner|100k-1M|As it is|
+Terraced|Tenancy|1k-10k|Tenancy = no valuation unless the user changes ownership_type|
+Terraced|TenantOwnership|1k-10k|As it is|
+Terraced|Unknown|100-1k|Ask user for ownership_type|
+Terraced|SiteLeashold|1k-10k|Recode 'SiteLeashold' to 'Owner'|
+Townhouse|Owner|100k-1M|As it is|
+Townhouse|Tenancy|1k-10k|Tenancy = no valuation unless the user changes ownership_type|
+Townhouse|TenantOwnership|10k-100k|As it is|
+Townhouse|Unknown|1k-10k|Ask user for ownership_type|
+Townhouse|SiteLeashold|10k-100k|Recode 'SiteLeashold' to 'Owner'|
+Farm|Owner|100k-1M|Recode home_type to 'SingleFamilyResidence'|
+Farm|Tenancy|1k-10k|Tenancy = no valuation unless the user changes ownership_type|
+Farm|TenantOwnership|<100|Not sure about theese, need to investigate. Until then: Ask user for both home_type and ownership_type|
+Farm|Unknown|0|No need to handle|
+Farm|SiteLeashold|<100|Recode home_type to SingleFamilyResidence and 'SiteLeashold' to 'Owner'|
+Cabin|Owner|10k-100k|if user live in the house: Recode home_type to "SingleFamilyResidence'|
+Cabin|Tenancy|100-1k|Tenancy = no valuation unless the user changes ownership_type|
+Cabin|TenantOwnership|<100|Not sure about theese, need to investigate. Until then: Ask user for both home_type and ownership_type|
+Cabin|Unknown|0|No need to handle|
+Cabin|SiteLeashold|<100|Recode ownership_type to "Owner". IF the user lives in the house, recode home_type to cabin|
+Apartment|Owner|100-1k|Apartment with ownership_type cannot get valuations at the moment|
+Apartment|Tenancy|>1M|Tenancy = no valuation unless the user changes ownership_type|
+Apartment|TenantOwnership|>1M|As it is|
+Apartment|Unknown|100k-1M|Ask user for ownership_type|
+Apartment|SiteLeashold|0|No need to handle|
+Unknown|Owner|1k-10k|Ask user for both home_type and ownership_type|
+Unknown|Tenancy|10k-100k|Tenancy = no valuation unless the user changes ownership_type|
+Unknown|TenantOwnership|10k-100k|Ask user for both home_type and ownership_type|
+Unknown|Unknown|100k-1M|Ask user for both home_type and ownership_type|
+Unknown|SiteLeashold|0|No need to handle|
+
 
 # Model Usage
 
