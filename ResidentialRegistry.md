@@ -43,7 +43,10 @@ unparsed_address? Needed from the beginning or maybe add later?
 Every street_name is unique within each postal_area. If there is a postal_area in the API call, postal_code is not used. The postal codes in Sweden change frequently, which leads to errors. Postal areas are more stable over time. 
 
 ### Note on property_sub_type
-We follow the RESO standard to the largest possible extent. However, the Swedish house types "kedjehus" ('chain house') and "radhus" ('row house') are not separated in the RESO standard. We use 'Terraced' for "kedjehus" and 'Townhouse' for "radhus". The difference is that for a "kedjehus" there is a building, usually a garage, between the houses that is connecting them.
+We follow the RESO standard to the largest possible extent. There are some things to know about:
+ - The Swedish house types "kedjehus" ('chain house') and "radhus" ('row house') are not separated in the RESO standard. We use 'Terraced' for "kedjehus" and 'Townhouse' for "radhus". The difference is that for a "kedjehus" there is a building, usually a garage, between the houses that is connecting them. This might be changed in the future, we are in contact with RESO about it. We might want to use the term "linked house". 
+ - In Swedish official registries, no distinction is made between duplexes and single-family houses. Single-family houses classified as tenant-owned properties are likely to be duplexes.
+ - Houses classified as cabins are based on outdated information. Many of these houses have been renovated and now function as ordinary single-family homes. Conversely, some houses classified as single-family homes are now used as cabins
 
 ### Notes on occupant_type
  - Many homes are classed as "unknown". Most of them are rentals.
@@ -66,7 +69,7 @@ In the table below, cases that are not covered by the recommendation above are m
 | ------------- | ------------- | ------------- | ------------- |
 SingleFamilyResidence|Owner|>1M|As it is|
 SingleFamilyResidence|Tenancy|10k-100k|Tenancy = no valuation unless the user changes ownership_type|
-SingleFamilyResidence|TenantOwnership|1k-10k|***Recode SingleFamilyResidence to 'Terraced'*** Might be duplex houses. At the moment the model handles them as 'Terraced'|
+SingleFamilyResidence|TenantOwnership|1k-10k|***Recode SingleFamilyResidence to 'Townhouse'*** Might be duplex houses. At the moment the AVM model will handle them as 'Townhouse'. |
 SingleFamilyResidence|Unknown|0|No need to handle|
 SingleFamilyResidence|SiteLeashold|10k-100k|Recode 'SiteLeashold' to 'Owner'|
 Terraced|Owner|100k-1M|As it is|
