@@ -61,7 +61,7 @@ We follow the RESO standard to the largest possible extent. There are some thing
 The table below covers all possible combinations and our recommendations on how to handle them. The use case we cover is when a user is doing a valuation of a home and there is a possibility for the user to change information. Some general rules will handle many of the recommendations in the table:
  - ownership_type = Tenancy : No valuations can be provided unless ownership_type is changed by the user
  - ownership_type = SiteLeashold : At the moment, our AVM does not handle site leashold. The valuation must be done as if the ownership_type is 'Owner'. We suggest automatically recoding. However, the valuation will be to high and it might be appropriate to add a comment to the user.
- - home_type = cabin: Be aware that the houses that are classified as cabins might be something else. Many cabins have been upgraded to normal houses. If for instance, the user lives in the house, it is no longer a cabin. In that case, we suggest that home_type is changed to 'Owner'
+ - home_type = cabin: Be aware that the houses that are classified as cabins might be something else. Many cabins have been upgraded to normal houses. If for instance, the user lives in the house, it is no longer a cabin. In that case, we suggest that home_type is changed to 'SingleFamilyResidence'
 
 In the table below, cases that are not covered by the recommendation above are marked with ***bold italics***
 
