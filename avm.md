@@ -32,8 +32,9 @@ At the moment, we treat houses on land leaseholds as "Owner". In general, the mo
 ## Data validation
 This is our recommended settings. Note that homes with extreme values are likely to not get a valuation. The min and max values in the table below are meant to avoid typing mistakes and entering information that the API cannot handle. 
 
-| ------------- | ------------- | ------------- |
+
 | Parameter | min | max | 
+| ------------- | ------- | ------- |
 | living_area | 15 | 500 | 
 | lot_size_area | 50 | 30000 | 
 | secondary_area | 0 | 500 |
