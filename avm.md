@@ -42,8 +42,8 @@ This is our recommended settings. Note that homes with extreme values are likely
 | association_fee | 0 | 25 000 | 
 | year_built | 1500 | 'current year' | 
 
-Note: All values are integers! Decimals are not allowed at the moment. 
-Note: Do NOT use "0" as missing value! Some apartments have association fee = 0.
+ * Note: All values are integers! Decimals are not allowed at the moment. 
+ * Note: Do NOT use "0" as missing value! Some apartments have association fee = 0.
 
 # Model Usage
 
