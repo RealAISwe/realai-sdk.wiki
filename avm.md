@@ -39,8 +39,8 @@ This is our recommended settings. Note that homes with extreme values are likely
 | lot_size_area | 50 | 30000 | 
 | secondary_area | 0 | 500 |
 | rooms_total | 1 | 20 | 
-| association_fee | 0 | max | 
-| year_built | min | max | 
+| association_fee | 0 | 25 000 | 
+| year_built | 1500 | 'current year' | 
 
 Note: All values are integers! Decimals are not allowed at the moment. 
 Note: Do NOT use "0" as missing value! Some apartments have association fee = 0.
