@@ -29,9 +29,10 @@ For 'SingleFamilyResidence' and 'Duplex', you can assume that occupant_type is "
 
 At the moment, we treat houses on land leaseholds as "Owner". In general, the model will overestimate the valuations of land leaseholds. This error will likely be small due to low lease amounts in Sweden.
 
-# Data validation
+## Data validation
 This is our recommended settings. Note that homes with extreme values are likely to not get a valuation. The min and max values in the table below are meant to avoid typing mistakes and entering information that the API cannot handle. 
 
+| ------------- | ------------- | ------------- |
 | Parameter | min | max | 
 | living_area | 15 | 500 | 
 | lot_size_area | 50 | 30000 | 
