@@ -35,7 +35,7 @@ This is our recommended settings. Note that homes with extreme values are likely
 
 | Parameter | min | max | 
 | ------------- | ------- | ------- |
-| living_area | 15 | 500 | 
+| living_area | 15 | 600 | 
 | lot_size_area | 50 | 30000 | 
 | secondary_area | 0 | 500 |
 | rooms_total | 1 | 20 | 
