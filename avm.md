@@ -5,10 +5,10 @@
 | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
 | property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. Accepted values are 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm' | All | Necessary
 | occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership' | All | Necessary
-| living_area | int | 75 | Living area of home in square meters | All |Necessary
+| living_area | decimal | 75 | Living area of home in square meters | All |Necessary
 | lot_size_area | int | 1000 | Lot area in square meters |  All houses |Low
 | secondary_area | int | 40 | Secondary area of home in square meters | All houses |Medium
-| rooms_total | int | 4 | Number of rooms in home | Apartment |Low
+| rooms_total | decimal | 4 | Number of rooms in home | Apartment |Low
 | association_fee | int | 3500 | Monthly co-operation member fee | occupant_type = TenantOwnership |Medium
 | year_built | int | 1950 | Building construction year | All |High
 | latitude | decimal | 59.405589 | Latitude of current residence | All |Necessary
