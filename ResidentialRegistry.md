@@ -69,7 +69,7 @@ In the table below, cases that are not covered by the recommendation above are m
 | ------------- | ------------- | ------------- | ------------- |
 SingleFamilyResidence|Owner|>1M|As it is|
 SingleFamilyResidence|Tenancy|10k-100k|Tenancy = no valuation unless the user changes ownership_type|
-SingleFamilyResidence|TenantOwnership|1k-10k|***Recode SingleFamilyResidence to 'Duplex'*** Might be duplex houses. At the moment the AVM model will handle them as 'Duplex'. REAL AI WILL FIX THIS - NO NEED TO HANDLE!!! |
+SingleFamilyResidence|TenantOwnership|1k-10k| If there is an end user, it is good to give them an opportunity to change this. Some are duplex houses, the term duplex does not exist in the Swedish Property Register. Some are townhouses, for instance single townhouses fit between other buildings. These houses can be hard to do valuations on. |
 SingleFamilyResidence|Unknown|0|No need to handle|
 SingleFamilyResidence|SiteLeashold|10k-100k|Recode 'SiteLeashold' to 'Owner'|
 Terraced|Owner|100k-1M|As it is|
