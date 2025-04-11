@@ -29,7 +29,7 @@ unparsed_address? Needed from the beginning or maybe add later?
 | postal_city| varchar(40) | Stockholm | postal area | All |
 | unit_number | smallint(4) | 1001 | unique number on every apartment at the same address| Apartment |
 | property_sub_type | string | 'SingleFamilyResidence' | Building structure type of home. 'Apartment', 'SingleFamilyResidence', 'Townhouse', 'Duplex', 'Terraced', 'Cabin', 'Farm', 'Unknown' | All | 
-| occupant_type | string | 'Owner' | Ownership type of home. Accepted values are 'Owner', 'TenantOwnership' | All | 
+| occupant_type | string | 'Owner' | Ownership type of home. 'Owner', 'TenantOwnership', 'Tenancy' , 'Unknown' | All | 
 | building_number | mediumint(5) | 1 | A numeric ID to identify buildings on the same property | All |
 | living_area | decimal | 75 | Living area of home in square meters | All | 
 | rooms_total | decimal | 4 | Number of rooms in home | Apartment... |
@@ -65,7 +65,7 @@ The table below covers all possible combinations and our recommendations on how 
 
 In the table below, cases that are not covered by the recommendation above are marked with ***bold italics***
 
-| home_type| ownership_type | frequency|  how to handle | 
+| property_sub_type | occupant_type | frequency|  how to handle | 
 | ------------- | ------------- | ------------- | ------------- |
 SingleFamilyResidence|Owner|>1M|As it is|
 SingleFamilyResidence|Tenancy|10k-100k|Tenancy = no valuation unless the user changes ownership_type|
