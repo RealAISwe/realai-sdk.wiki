@@ -1,6 +1,6 @@
 # Description
 
-THIS DOCUMENTATION IS UNDER DEVELOPMENT, BUT WE THINK MOST THINGS ARE CORRECT NOW! PLEASE LET US KNOW IF YOU HAVE ANY QUESTIONS!
+This is a documentation on how to fetch information on individual homes. Please let us know if you have questions, or if something is unclear!"
 
 ## Search parameters
 | Field name | Type | Example | Description |
@@ -13,7 +13,6 @@ THIS DOCUMENTATION IS UNDER DEVELOPMENT, BUT WE THINK MOST THINGS ARE CORRECT NO
 | postal_city| varchar(40) | Stockholm | postal area | All |
 | unit_number | smallint(4) | 1001 | unique number on every apartment at the same address| Apartment |
 
-unparsed_address? Needed from the beginning or maybe add later?
 
 
 ## Result
@@ -40,19 +39,19 @@ unparsed_address? Needed from the beginning or maybe add later?
 | stories_total | int | 4 | the highest floor on the address| Apartment |
 
 ### Note on address
-Every street_name is unique within each postal_area. If there is a postal_area in the API call, postal_code is not used. The postal codes in Sweden change frequently, which leads to errors. Postal areas are more stable over time. 
+Every street_name is unique within each postal_area. If there is a postal_area in the API call, postal_code is not used. The postal codes in Sweden change frequently, something that frequently leads to errors. Postal areas are more stable over time. 
 
 ### Note on property_sub_type
 We follow the RESO standard to the largest possible extent. There are some things to know about:
- - The Swedish house types "kedjehus" ('chain house') and "radhus" ('row house') are not separated in the RESO standard. We use 'Terraced' for "kedjehus" and 'Townhouse' for "radhus". The difference is that for a "kedjehus" there is a building, usually a garage, between the houses that is connecting them. This might be changed in the future, we are in contact with RESO about it. We might want to use the term "linked house". 
+ - The Swedish house types "kedjehus" ('chain house') and "radhus" ('row house') are not separated in the RESO standard. We use 'Terraced' for "kedjehus" and 'Townhouse' for "radhus". The difference is that for a "kedjehus" there is a building, usually a garage, between the houses that connects them. This might be changed to "linked-detached house" in the future; we are in contact with RESO about it.
  - In Swedish official registries, no distinction is made between duplexes and single-family houses. Single-family houses classified as tenant-owned properties are likely to be duplexes.
  - Houses classified as cabins are based on outdated information. Many of these houses have been renovated and now function as ordinary single-family homes. Conversely, some houses classified as single-family homes are now used as cabins
 
 ### Notes on occupant_type
  - Many homes are classed as "unknown". Most of them are rentals.
  - New homes are sometimes "unknown". It might take a while before they get the right classification. 
- - Single family houses that are labeled "unknown" are usually owned by a legal entity
- - For valuation purposes, a single family house with unknown occupant type can still be valued as if it was owned by a private individual
+ - Single-family houses that are labeled "unknown" are usually owned by a legal entity
+ - For valuation purposes, a single-family house with an unknown occupant type can still be valued as if it was owned by a private individual
  - If a value is 'Unknown': Ask the user
  - Farms cannot get a valuation as a farm. The AVM can only perform a valuation for a normal house. To do a valuation, home_type needs to be recoded to 'SingleFamilyHouse'. If so, we recommend a note to the user that the valuation does not include the value of the land or the farm buildings
  
@@ -60,8 +59,8 @@ We follow the RESO standard to the largest possible extent. There are some thing
 ## How to handle different combinations of home_type and ownership_type in AVM
 The table below covers all possible combinations and our recommendations on how to handle them. The use case we cover is when a user is doing a valuation of a home and there is a possibility for the user to change information. Some general rules will handle many of the recommendations in the table:
  - ownership_type = Tenancy : No valuations can be provided unless ownership_type is changed by the user
- - ownership_type = SiteLeashold : At the moment, our AVM does not handle site leashold. The valuation must be done as if the ownership_type is 'Owner'. We suggest automatically recoding. However, the valuation will be to high and it might be appropriate to add a comment to the user.
- - home_type = cabin: Be aware that the houses that are classified as cabins might be something else. Many cabins have been upgraded to normal houses. If for instance, the user lives in the house, it is no longer a cabin. In that case, we suggest that home_type is changed to 'SingleFamilyResidence'
+ - ownership_type = SiteLeashold : At the moment, our AVM does not handle site leasehold. The valuation must be done as if the ownership_type is 'Owner'. We suggest automatically recoding. However, the valuation will be too high, and it might be appropriate to add a comment to the user.
+ - home_type = cabin: Be aware that the houses that are classified as cabins might be something else. Many cabins have been upgraded to normal houses. If, for instance, the user lives in the house, it is no longer a cabin. In that case, we suggest that home_type is changed to 'SingleFamilyResidence'
 
 In the table below, cases that are not covered by the recommendation above are marked with ***bold italics***
 
@@ -69,7 +68,7 @@ In the table below, cases that are not covered by the recommendation above are m
 | ------------- | ------------- | ------------- | ------------- |
 SingleFamilyResidence|Owner|>1M|As it is|
 SingleFamilyResidence|Tenancy|10k-100k|Tenancy = no valuation unless the user changes ownership_type|
-SingleFamilyResidence|TenantOwnership|1k-10k| If there is an end user, it is good to give them an opportunity to change this. Some are duplex houses, the term duplex does not exist in the Swedish Property Register. Some are townhouses, for instance single townhouses fit between other buildings. These houses can be hard to do valuations on. |
+SingleFamilyResidence|TenantOwnership|1k-10k| If there is an end user, it is good to give them an opportunity to change this. Some are duplex houses; the term duplex does not exist in the Swedish Property Register. Some are townhouses, for instance, single townhouses fit between other buildings. These houses can be hard to do valuations on. |
 SingleFamilyResidence|Unknown|0|No need to handle|
 SingleFamilyResidence|SiteLeashold|10k-100k|Recode 'SiteLeashold' to 'Owner'|
 Terraced|Owner|100k-1M|As it is|
