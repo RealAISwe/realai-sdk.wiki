@@ -73,7 +73,7 @@ result = realai_client.avm(input_features={
 				   })
 
 
-# Print the predicted probability of moving
+# Print the predicted value
 print("Predicted Value of Home:", result['pred'])
 ```
 
