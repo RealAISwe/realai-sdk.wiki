@@ -17,7 +17,10 @@
 
 
 ### Note on Importance
-A general measurement of the importance of the variable for the valuation model. Note that something with "low" importance can still be very important in some cases. Our recommendation is to include all information. 
+A general measurement of the importance of the variable for the valuation model. Note that something with "low" importance can still be very important in some cases. Our recommendation is to include all information. Some examples:
+- House type (=property_sub_type) if you are doing a valuation on a single family house in an area with mostly townhouses
+- Lot size if you are doing a valuation on a home with a much smaller or larger lot size than the neighbours
+- Secondary area if some of the houses in the area have cellars and some don't.
 
 ### Note on property_sub_type
 We follow the RESO standard to the largest possible extent. However, the Swedish house types "kedjehus" ('chain house') and "radhus" ('row house') are not separated in the RESO standard. We use 'Terraced' for "kedjehus" and 'Townhouse' for "radhus". The difference is that for a "kedjehus" there is a building, usually a garage, between the houses that is connecting them.
@@ -28,6 +31,9 @@ For apartments, you can assume that the occupant_type is 'TenantOwnership'. The 
 For 'SingleFamilyResidence' and 'Duplex', you can assume that occupant_type is "Owner". However, there are some rare cases where these types of houses are tenant ownerships. 
 
 At the moment, we treat houses on land leaseholds as "Owner". In general, the model will overestimate the valuations of land leaseholds. This error will likely be small due to low lease amounts in Sweden.
+
+## About the model
+The model is non-parametric. There is no such thing as a linear or exponential relationship with the input data and the valuation. Such relationships might be derived from the model, but they are not a part of the model. Sometimes the value will be higher if the lot size is smaller, for instance if there are houses in the area with small lot size with other qualities that increase the value. A small lot size might also mean that the micro-area is very attractive, so people have built a lot of houses there... The data is used to find and weigh other transactions that are used for reference. It has proven to be a very good way to do it, even if the results in some cases will be counter-intuitive. If the users are allowed to change the data on their home and re-run the valuation, sometimes they will get unexpected results.
 
 ## Data validation
 This is our recommended settings. Note that homes with extreme values are likely to not get a valuation. The min and max values in the table below are meant to avoid typing mistakes and entering information that the API cannot handle. 
