@@ -41,6 +41,19 @@ This is a documentation on how to fetch information on individual homes. Please 
 ### Note on address
 Every street_name is unique within each postal_area. If there is a postal_area in the API call, postal_code is not used. The postal codes in Sweden change frequently, something that frequently leads to errors. Postal areas are more stable over time. 
 
+There are four types of addresses in Sweden:
+Street Address ("Gatuadress")
+Example: Norra Åsvägen 50A 
+
+Distance-Based Adress ("Metertalsadress"
+Example: Landsvägen 69-6 Håbo (We are investigating this, there might be an issue with the format!)
+
+Village Address ("Byadress")
+Example: Backen 12A, Hedesunda, Gävle (We are investigating this, there might be an issue with the format!)
+
+Farm Address ("Gårdsadress")
+Example: Backen Norrgården 1B, Hedesunda, Gävle (We are investigating this, there might be an issue with the format!)
+
 ### Note on property_sub_type
 We follow the RESO standard to the largest possible extent. There are some things to know about:
  - The Swedish house types "kedjehus" ('chain house') and "radhus" ('row house') are not separated in the RESO standard. We use 'Terraced' for "kedjehus" and 'Townhouse' for "radhus". The difference is that for a "kedjehus" there is a building, usually a garage, between the houses that connects them. This might be changed to "linked-detached house" in the future; we are in contact with RESO about it.
