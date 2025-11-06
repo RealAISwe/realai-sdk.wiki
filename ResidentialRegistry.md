@@ -42,6 +42,7 @@ This is a documentation on how to fetch information on individual homes. Please 
 Every street_name is unique within each postal_area. If there is a postal_area in the API call, postal_code is not used. The postal codes in Sweden change frequently, something that frequently leads to errors. Postal areas are more stable over time. 
 
 There are four types of addresses in Sweden:
+
 Street Address ("Gatuadress")
 Example: Norra Åsvägen 50A 
 
