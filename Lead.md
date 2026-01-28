@@ -21,7 +21,7 @@ The Lead API is a service that integrates property valuation data with Vitec CRM
 | zip_code | string | '11422' | Postal code of the property | All | Necessary
 | city | string | 'Stockholm' | City where the property is located | All | Optional
 | custom_field | string | 'Bortrest till 1 mars' | Optional text message to the agent | All | Optional
-| qualification | string | 'Angett flytt inom 12 mån' | Information about how the lead is qualified | All | Necessary
+| qualification | string | 'Angett flytt inom 12 mån' | Information about how the lead is qualified. Use standard text, see below! | All | Necessary
 
 ### Property Information
 | Field name  | Type | Example | Description | Used for | Importance |
@@ -43,6 +43,16 @@ The API follows the same property type classification as Real AI's AVM:
 - **Townhouse** (radhus): Row houses
 - **Terraced** (kedjehus): Chain houses (connected by a garage or similar structure)
 - **Duplex** (parhus): Semi-detached houses
+
+### Note on qualification
+This is a required message to the agent, with information on how the lead is qualified. We have chosen to use a string format to be flexible, but this might change later. The text is sent as it is to the agent, so at the moment we have to use Swedish for consistency with the end users. 
+
+We recommend you to use one of these two alternatives:
+- 'Har angett att försäljning är trolig inom 12 mån.'
+- 'Har inte angett att försäljning är trolig inom 12 mån.'
+
+If you want to, you can also use a qualifier for this, but it is not necessary at the moment:
+- 'Ska sälja snart och vill anlita en mäklare'
 
 ### Generated Message Format
 The API automatically generates a Swedish-language message sent to the Vitec CRM. The message includes:
