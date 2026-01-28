@@ -20,6 +20,8 @@ The Lead API is a service that integrates property valuation data with Vitec CRM
 | address | string | 'Storgatan 12' | Street address of the property | All | Necessary
 | zip_code | string | '11422' | Postal code of the property | All | Optional
 | city | string | 'Stockholm' | City where the property is located | All | Optional
+| custom_field | string | 'Bortrest till 1 mars' | Optional text message to the agent | All | Optional
+| qualification | string | 'Angett flytt inom 12 mån' | Information about how the lead is qualified | All | Necessary
 
 ### Property Information
 | Field name  | Type | Example | Description | Used for | Importance |
