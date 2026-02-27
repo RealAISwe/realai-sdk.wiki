@@ -144,7 +144,7 @@ response = requests.post(
     headers={
             'accept': 'application/json',
             'Content-Type': 'application/json',
-            'Authorization': 'Bearer ' + "ACCESS_TOKEN"
+            'Authorization': 'Bearer ' + "{ACCESS_TOKEN}"
         },
     json=lead_data
 )
