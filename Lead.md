@@ -113,8 +113,8 @@ API_URL = "https://api.modelmarket.io/v1/models/normal/realai/lead"
 # Prepare lead data
 lead_data = {
     "customer": {
-        "customer_id": "ABC123",
-        "lead_id": "LEAD456"
+        "customer_id": "M12198",
+        "lead_id": "LET5NSWK7L2KKNJDVJH98"
     },
     "person": {
         "first_name": "Erik",
@@ -141,9 +141,14 @@ lead_data = {
 # Send lead
 response = requests.post(
     f"{API_URL}",
-    headers={"Content-Type": "application/json"},
+    headers={
+            'accept': 'application/json',
+            'Content-Type': 'application/json',
+            'Authorization': 'Bearer ' + "ACCESS_TOKEN"
+        },
     json=lead_data
 )
+
 
 # Print result
 result = response.json()
