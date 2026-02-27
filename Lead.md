@@ -140,7 +140,7 @@ lead_data = {
 
 # Send lead
 response = requests.post(
-    f"{API_URL}/lead",
+    f"{API_URL}",
     headers={"Content-Type": "application/json"},
     json=lead_data
 )
