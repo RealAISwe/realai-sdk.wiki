@@ -108,7 +108,7 @@ import requests
 import json
 
 # API Configuration
-API_URL = "https://your-lead-api-endpoint.com"
+API_URL = "https://api.modelmarket.io/v1/models/normal/realai/lead"
 
 # Prepare lead data
 lead_data = {
