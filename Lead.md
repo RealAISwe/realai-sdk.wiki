@@ -85,22 +85,6 @@ Creates a new lead in Vitec CRM with customer, person, and property information.
 }
 ```
 
-### GET /lead_ids
-Retrieves available lead sources for a specific customer.
-
-**Query Parameters:**
-- `customer_id` (optional): The customer ID to query
-
-**Response:**
-```json
-[
-  {
-    "id": "LEAD456",
-    "name": "Real AI Valuation Leads"
-  }
-]
-```
-
 ## Python SDK Example
 
 ```python
