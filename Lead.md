@@ -85,7 +85,7 @@ Creates a new lead in Vitec CRM with customer, person, and property information.
 }
 ```
 
-## Python SDK Example
+## Python Example
 
 ```python
 import requests
