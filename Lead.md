@@ -21,6 +21,7 @@ The Lead API is a service that integrates property valuation data with Vitec CRM
 | zip_code | string | '11422' | Postal code of the property | All | Necessary
 | city | string | 'Stockholm' | City where the property is located | All | Optional
 | custom_field | string | 'Bortrest till 1 mars' | Optional text message to the agent | All | Optional
+| sell_within_12_months | Boolean | True/False | Indicates whether the property is expected to be sold within the next 12 months | All | Necessary |
 | qualification | string | 'Angett flytt inom 12 mån' | Information about how the lead is qualified. Use standard text, see below! | All | Necessary
 
 ### Property Information
@@ -92,7 +93,7 @@ import requests
 import json
 
 # API Configuration
-API_URL = "https://api.modelmarket.io/v1/models/normal/realai/lead"
+API_URL = "https://api.modelmarket.io/v1/leads"
 
 # Prepare lead data
 lead_data = {
