@@ -15,7 +15,7 @@ The Lead API is a service that integrates property valuation data with Vitec CRM
 | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
 | first_name | string | 'Erik' | First name of the lead contact | All | Necessary
 | last_name | string | 'Andersson' | Last name of the lead contact | All | Necessary
-| email | string | 'erik.andersson@example.com' | Email address of the lead contact | All | Necessary
+| email | string | 'erik.andersson@example.com' | Email address of the lead contact | All | Optional
 | phone | string | '+46701234567' | Phone number of the lead contact | All | Necessary
 | address | string | 'Storgatan 12' | Street address of the property | All | Necessary
 | zip_code | string | '11422' | Postal code of the property | All | Necessary
