@@ -46,14 +46,18 @@ The API follows the same property type classification as Real AI's AVM:
 - **Duplex** (parhus): Semi-detached houses
 
 ### Note on qualification
-This is a required message to the agent, with information on how the lead is qualified. We have chosen to use a string format to be flexible, but this might change later. The text is sent as it is to the agent, so at the moment we have to use Swedish for consistency with the end users. 
+This is a required message to the agent, with information on how the lead is qualified, while "sell_within_12_months" is used by the system to handle the leads correctly. The qualification-field can be more informative. We have chosen to use a string format to be flexible. The text is sent as it is to the agent, so at the moment we have to use Swedish for consistency with the end users. 
 
 We recommend you to use one of these two alternatives:
 - 'Har angett att försäljning är trolig inom 12 mån.'
 - 'Har inte angett att försäljning är trolig inom 12 mån.'
 
-If you want to, you can also use a qualifier for this, but it is not necessary at the moment:
+If you want to, you can use other texts to make it even more informative for the agents, for instance:
 - 'Ska sälja snart och vill anlita en mäklare'
+- 'Har angett att försäljning är trolig inom 12 mån.'
+- 'Har angett att försäljning är trolig lite längre fram, men efter 12 mån.'
+- 'Inte intresserad av att sälja inom överskådlig tid, men vill ha hjälp med en värdering'
+Contact us if you want to use other options!
 
 ### Generated Message Format
 The API automatically generates a Swedish-language message sent to the Vitec CRM. The message includes:
