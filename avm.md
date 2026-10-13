@@ -50,7 +50,7 @@ This is our recommended settings. Note that homes with extreme values are likely
 | association_fee | 0 | 25 000 | 
 | year_built | 1500 | 'current year' | 
 
- * Note: All values are integers! Decimals are not allowed at the moment. 
+ * Note: We recommend using integers for all values. Decimals could be relevant for number of rooms and living area, but are not recommended. Half-rooms are treated very differently in the underlying data, meaning that the effect of a half-room is questionable. Living area is usually rounded in the underlying data, so not rounding might make the valuation worse. A very small change in living area might sometimes lead to (small) unintuitive changes in the valuation. 
  * Note: Do NOT use "0" as missing value! 0 is a valid value for association fee and secondary area. Use Null or do not send the parameter. 
 
 # Model Usage
